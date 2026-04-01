@@ -1,1 +1,1 @@
-f1.txt is file in master
+f1.txt is file in master,dev1,dev2
